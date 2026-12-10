@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galería del Taller de Godot</title>
+  <meta name="description" content="Juegos 3D creados por los alumnos del taller de Godot. Descargalos para jugar o para editarlos.">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="contenedor barra__interior">
+      <a class="marca" href="index.html">
+        <span class="marca__icono" aria-hidden="true">🎮</span>
+        <span class="marca__texto" data-config="taller">Taller de Godot</span>
+      </a>
+      <a class="boton boton--godot" href="godot.html">
+        Godot <span data-config="godot.version_corta"></span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="portada-sitio">
+      <div class="contenedor">
+        <h1>Galería de juegos</h1>
+        <p class="portada-sitio__bajada" data-config="subtitulo"></p>
+
+        <aside class="aviso-godot">
+          <div>
+            <strong>Versión del taller: Godot <span data-config="godot.version_corta"></span></strong>
+            <span class="aviso-godot__edicion">Edición <span data-config="godot.edicion"></span></span>
+            <p data-config="godot.notas"></p>
+          </div>
+          <a class="boton boton--secundario" href="godot.html">Cómo descargarlo</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="contenedor" aria-labelledby="titulo-juegos">
+      <div class="seccion__encabezado">
+        <h2 id="titulo-juegos">Juegos</h2>
+        <span class="contador" id="contador"></span>
+      </div>
+
+      <p class="estado" id="estado">Cargando juegos…</p>
+      <ul class="grilla" id="grilla"></ul>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p class="pie__enlaces">
+        <a href="tutoriales/ejecutar.html">Cómo jugar</a>
+        <a href="tutoriales/abrir-proyecto.html">Cómo abrir un proyecto</a>
+        <a href="godot.html">Godot <span data-config="godot.version_corta"></span></a>
+      </p>
+      <p><span data-config="taller">Taller de Godot</span> · Juegos hechos con <a href="https://godotengine.org" target="_blank" rel="noopener">Godot Engine</a></p>
+      <p class="pie__nota">Cada juego pertenece a sus autores y se publica con su permiso.</p>
+    </div>
+  </footer>
+
+  <script src="js/comun.js"></script>
+  <script src="js/catalogo.js"></script>
+</body>
+</html>

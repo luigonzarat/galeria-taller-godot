@@ -1,0 +1,11 @@
+{
+  "taller": "Taller de Videojuegos con Godot",
+  "subtitulo": "Juegos 3D creados por nuestros alumnos. Descargalos para jugar o abrilos en Godot para ver cómo están hechos.",
+  "godot": {
+    "version": "4.5.1-stable",
+    "version_corta": "4.5.1",
+    "edicion": "Estándar (GDScript)",
+    "descarga": "https://godotengine.org/download/archive/4.5.1-stable/",
+    "notas": "Usá exactamente esta versión para abrir los proyectos. En la página de descarga elegí Standard, no .NET."
+  }
+}

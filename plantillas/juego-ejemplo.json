@@ -1,0 +1,22 @@
+{
+  "id": "nombre-del-juego",
+  "titulo": "Nombre del Juego",
+  "autores": ["Nombre I."],
+  "anio": 2026,
+  "descripcion": "Una o dos oraciones sobre de qué se trata el juego.",
+  "controles": "WASD para moverse, Espacio para saltar, Esc para pausar.",
+  "portada": "juegos/nombre-del-juego/portada.jpg",
+  "capturas": [
+    "juegos/nombre-del-juego/captura-1.jpg"
+  ],
+  "godot_version": "4.5.1-stable",
+  "ejecutable": {
+    "windows": "https://drive.google.com/file/d/PEGAR_ID/view",
+    "sha256": "PEGAR_RESULTADO_DE_Get-FileHash",
+    "tamanio": "000 MB"
+  },
+  "proyecto": {
+    "url": "https://drive.google.com/file/d/PEGAR_ID/view",
+    "tamanio": "0,0 GB"
+  }
+}

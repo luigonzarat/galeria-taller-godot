@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juego · Galería del Taller de Godot</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="contenedor barra__interior">
+      <a class="marca" href="index.html">
+        <span class="marca__icono" aria-hidden="true">🎮</span>
+        <span class="marca__texto" data-config="taller">Taller de Godot</span>
+      </a>
+      <a class="boton boton--godot" href="godot.html">
+        Godot <span data-config="godot.version_corta"></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="contenedor ficha">
+    <a class="volver" href="index.html">← Volver a todos los juegos</a>
+
+    <p class="estado" id="estado">Cargando juego…</p>
+
+    <article id="ficha" hidden>
+      <header class="ficha__encabezado">
+        <h1 id="titulo"></h1>
+        <p class="ficha__autores" id="autores"></p>
+        <div class="tarjeta__etiquetas" id="etiquetas"></div>
+      </header>
+
+      <div class="ficha__portada tarjeta__imagen" id="portada"></div>
+
+      <div class="ficha__info">
+        <section>
+          <h2>De qué se trata</h2>
+          <p id="descripcion"></p>
+        </section>
+        <section id="seccion-controles">
+          <h2>Controles</h2>
+          <p class="ficha__controles" id="controles"></p>
+        </section>
+      </div>
+
+      <section id="seccion-capturas" hidden>
+        <h2>Capturas</h2>
+        <ul class="capturas" id="capturas"></ul>
+      </section>
+
+      <div class="descargas">
+        <!-- JUGAR -->
+        <section class="bloque bloque--jugar" aria-labelledby="titulo-jugar">
+          <h2 id="titulo-jugar"><span aria-hidden="true">🎮</span> Jugar</h2>
+          <p>Descargá el juego listo para jugar en <strong>Windows</strong>. No hace falta instalar Godot.</p>
+
+          <a class="boton boton--grande" id="boton-ejecutable" target="_blank" rel="noopener">Descargar para Windows</a>
+          <p class="bloque__dato" id="tamanio-ejecutable"></p>
+
+          <div class="bloque__aviso">
+            <strong>¿Windows dice que el archivo es peligroso?</strong>
+            Es normal en juegos hechos por estudiantes: no están firmados por una empresa. Todos los juegos los revisa el profe antes de publicarlos.
+            <a href="tutoriales/ejecutar.html">Mirá el paso a paso para abrirlo →</a>
+          </div>
+
+          <details class="hash" id="hash" hidden>
+            <summary>Verificar el archivo (SHA-256)</summary>
+            <p>Si querés comprobar que el <code>.exe</code> es el mismo que publicó el profe, compará este código con el que da PowerShell:</p>
+            <pre><code>Get-FileHash .\nombre-del-juego.exe -Algorithm SHA256</code></pre>
+            <div class="hash__valor">
+              <code id="hash-valor"></code>
+              <button type="button" class="boton boton--chico" id="copiar-hash">Copiar</button>
+            </div>
+          </details>
+        </section>
+
+        <!-- EDITAR -->
+        <section class="bloque bloque--editar" aria-labelledby="titulo-editar">
+          <h2 id="titulo-editar"><span aria-hidden="true">🛠️</span> Editar</h2>
+          <p>Descargá el proyecto completo para abrirlo en Godot y ver o modificar cómo está hecho.</p>
+
+          <a class="boton boton--grande boton--secundario" id="boton-proyecto" target="_blank" rel="noopener">Descargar proyecto</a>
+          <p class="bloque__dato" id="tamanio-proyecto"></p>
+
+          <div class="bloque__aviso">
+            <strong>Necesitás Godot <span id="version-requerida"></span></strong>
+            (edición <span data-config="godot.edicion"></span>). Con otra versión el proyecto puede no abrir o romperse.
+            <a data-godot-link href="https://godotengine.org/download/archive/" target="_blank" rel="noopener">Descargar esa versión</a> ·
+            <a href="tutoriales/abrir-proyecto.html">Cómo abrir el proyecto →</a>
+          </div>
+          <p class="bloque__alerta" id="alerta-version" hidden></p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p class="pie__enlaces">
+        <a href="tutoriales/ejecutar.html">Cómo jugar</a>
+        <a href="tutoriales/abrir-proyecto.html">Cómo abrir un proyecto</a>
+        <a href="godot.html">Godot <span data-config="godot.version_corta"></span></a>
+      </p>
+      <p><span data-config="taller">Taller de Godot</span> · Juegos hechos con <a href="https://godotengine.org" target="_blank" rel="noopener">Godot Engine</a></p>
+      <p class="pie__nota">Cada juego pertenece a sus autores y se publica con su permiso.</p>
+    </div>
+  </footer>
+
+  <script src="js/comun.js"></script>
+  <script src="js/ficha.js"></script>
+</body>
+</html>

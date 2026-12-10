@@ -1,0 +1,42 @@
+[
+  {
+    "id": "juego-de-ejemplo-1",
+    "titulo": "Juego de ejemplo 1",
+    "autores": ["Alumno A.", "Alumna B."],
+    "anio": 2026,
+    "descripcion": "Este es un juego de ejemplo para probar la web. Reemplazalo por un juego real.",
+    "controles": "WASD para moverse, Espacio para saltar, Esc para pausar.",
+    "portada": "juegos/juego-de-ejemplo-1/portada.jpg",
+    "capturas": [],
+    "godot_version": "4.5.1-stable",
+    "ejecutable": {
+      "windows": "https://drive.google.com/file/d/ID_DEL_EJECUTABLE/view",
+      "sha256": "",
+      "tamanio": "85 MB"
+    },
+    "proyecto": {
+      "url": "https://drive.google.com/file/d/ID_DEL_PROYECTO/view",
+      "tamanio": "1,2 GB"
+    }
+  },
+  {
+    "id": "juego-de-ejemplo-2",
+    "titulo": "Juego de ejemplo 2",
+    "autores": ["Alumno C."],
+    "anio": 2026,
+    "descripcion": "Otro juego de ejemplo. Sin portada, para ver cómo queda la tarjeta cuando falta la imagen.",
+    "controles": "Flechas para moverse, Z para disparar.",
+    "portada": "",
+    "capturas": [],
+    "godot_version": "4.5.1-stable",
+    "ejecutable": {
+      "windows": "https://drive.google.com/file/d/ID_DEL_EJECUTABLE/view",
+      "sha256": "",
+      "tamanio": "120 MB"
+    },
+    "proyecto": {
+      "url": "https://drive.google.com/file/d/ID_DEL_PROYECTO/view",
+      "tamanio": "1,4 GB"
+    }
+  }
+]

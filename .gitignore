@@ -1,0 +1,13 @@
+# Configuración local de Claude / editores
+.claude/
+.vscode/
+
+# Archivos de juegos: van a Google Drive, no al repositorio
+*.zip
+*.exe
+*.pck
+
+# Basura del sistema
+Thumbs.db
+desktop.ini
+.DS_Store

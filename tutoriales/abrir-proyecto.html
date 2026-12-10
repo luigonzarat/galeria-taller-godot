@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abrir un proyecto · Galería del Taller de Godot</title>
+  <meta name="description" content="Paso a paso para abrir en Godot el proyecto de un juego del taller y ver cómo está hecho.">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="contenedor barra__interior">
+      <a class="marca" href="../index.html">
+        <span class="marca__icono" aria-hidden="true">🎮</span>
+        <span class="marca__texto" data-config="taller">Taller de Godot</span>
+      </a>
+      <a class="boton boton--godot" href="../godot.html">
+        Godot <span data-config="godot.version_corta"></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="contenedor tutorial">
+    <a class="volver" href="../index.html">← Volver a los juegos</a>
+
+    <h1>🛠️ Cómo abrir un proyecto en Godot</h1>
+    <p class="tutorial__bajada">Para ver cómo está hecho un juego, cambiarle cosas o usarlo para aprender.</p>
+
+    <nav class="indice" aria-label="En esta página">
+      <strong>En esta página</strong>
+      <ol>
+        <li><a href="#antes">Antes de empezar</a></li>
+        <li><a href="#pasos">Paso a paso</a></li>
+        <li><a href="#problemas">Problemas frecuentes</a></li>
+      </ol>
+    </nav>
+
+    <!-- ===================================================== -->
+    <h2 id="antes">Antes de empezar</h2>
+    <div class="nota nota--alerta">
+      <p><strong>⚠️ Usá la misma versión de Godot que el taller: Godot <span data-config="godot.version_corta"></span>, edición <span data-config="godot.edicion"></span>.</strong></p>
+      <p>Con otra versión el proyecto puede no abrir, mostrar errores o romperse. Si un juego se hizo con otra versión, su página lo avisa.</p>
+      <p><a href="../godot.html">Cómo descargar Godot <span data-config="godot.version_corta"></span> →</a></p>
+    </div>
+    <div class="nota">
+      <p><strong>💾 Lugar libre en el disco</strong></p>
+      <p>Los proyectos pesan más de 1 GB. Necesitás al menos el <strong>triple</strong> del tamaño del .zip libre: el .zip, la carpeta extraída y los archivos que Godot crea al abrirlo.</p>
+    </div>
+
+    <!-- ===================================================== -->
+    <h2 id="pasos">Paso a paso</h2>
+    <ol class="pasos">
+      <li>
+        <strong>Tené Godot <span data-config="godot.version_corta"></span> listo</strong>
+        <p>Si todavía no lo tenés, seguí los pasos de la página <a href="../godot.html">Godot <span data-config="godot.version_corta"></span></a>. Godot no se instala: se descomprime y se abre.</p>
+      </li>
+
+      <li>
+        <strong>Descargá el proyecto</strong>
+        <p>En la página del juego, en el bloque <span class="ui">🛠️ Editar</span>, tocá <span class="ui">Descargar proyecto</span>. Se abre Google Drive.</p>
+        <p>Tocá la flecha de descarga. Como el archivo es grande, Drive avisa <em>"No se puede analizar este archivo en busca de virus"</em>: tocá <span class="ui">Descargar de todas formas</span>. Puede tardar varios minutos.</p>
+        <figure class="captura-tutorial">
+          <img src="../img/tutoriales/drive-descargar-de-todas-formas.png" alt="Aviso de Google Drive con el botón Descargar de todas formas">
+          <figcaption>El aviso de Google Drive con archivos grandes.</figcaption>
+        </figure>
+      </li>
+
+      <li>
+        <strong>Extraé el .zip en una carpeta con ruta corta</strong>
+        <p>Creá una carpeta como <code>C:\Godot\Proyectos</code>. Clic derecho sobre el <code>.zip</code> → <span class="ui">Extraer todo…</span> → <span class="ui">Examinar…</span> → elegí esa carpeta → <span class="ui">Extraer</span>.</p>
+        <p>¿Por qué una ruta corta? Windows tiene problemas con rutas muy largas (por ejemplo, adentro de Descargas → carpeta → carpeta → …) y Godot puede no encontrar algunos archivos.</p>
+      </li>
+
+      <li>
+        <strong>Abrí Godot y tocá "Importar"</strong>
+        <p>Al abrir Godot aparece el <strong>Administrador de proyectos</strong>. Tocá <span class="ui">Importar</span>.</p>
+        <figure class="captura-tutorial">
+          <img src="../img/tutoriales/godot-importar.png" alt="Administrador de proyectos de Godot con el botón Importar">
+          <figcaption>El botón Importar en el Administrador de proyectos.</figcaption>
+        </figure>
+      </li>
+
+      <li>
+        <strong>Elegí el archivo <code>project.godot</code></strong>
+        <p>Buscá la carpeta que extrajiste y entrá hasta encontrar el archivo <code>project.godot</code> (el que tiene el ícono de Godot). Seleccionalo y confirmá con <span class="ui">Importar</span> (o <span class="ui">Importar y editar</span>).</p>
+        <p>Si no lo encontrás, puede estar una carpeta más adentro: a veces el .zip trae una carpeta con el nombre del juego.</p>
+      </li>
+
+      <li>
+        <strong>Esperá la primera carga</strong>
+        <p>La primera vez Godot tarda: tiene que preparar (importar) todos los modelos 3D, texturas y sonidos, y crea una carpeta oculta llamada <code>.godot</code>. Puede llevar varios minutos. Las próximas veces abre rápido.</p>
+      </li>
+
+      <li>
+        <strong>Probá el juego desde el editor</strong>
+        <p>Apretá <kbd>F5</kbd> (o el botón ▶ arriba a la derecha) para jugarlo. Apretá <kbd>F8</kbd> para cerrarlo y volver al editor.</p>
+      </li>
+
+      <li>
+        <strong>¡A investigar! 🔍</strong>
+        <p>Mirá las escenas en el panel <span class="ui">Sistema de archivos</span> y los scripts (<code>.gd</code>). Si vas a cambiar cosas, conviene hacer una copia de la carpeta antes, así siempre tenés el original.</p>
+      </li>
+    </ol>
+
+    <!-- ===================================================== -->
+    <h2 id="problemas">Problemas frecuentes</h2>
+    <div class="problemas">
+      <details>
+        <summary>Godot dice que el proyecto es de otra versión y pregunta si quiero convertirlo o abrirlo igual</summary>
+        <p><strong>Cancelá.</strong> Significa que tu Godot no es la versión con la que se hizo el juego. Revisá en la página del juego qué versión necesita, descargá esa y abrilo con ella. Si lo convertís, el proyecto puede quedar con errores.</p>
+      </details>
+      <details>
+        <summary>Aparecen errores en rojo o "dependencias faltantes"</summary>
+        <p>Puede faltar algún archivo (por ejemplo, si la descarga se cortó o el .zip no se extrajo completo). Borrá la carpeta, volvé a descargar el .zip y extraelo de nuevo. Si sigue igual, avisale al profe.</p>
+      </details>
+      <details>
+        <summary>No encuentro el archivo project.godot</summary>
+        <p>Entrá en las carpetas que se crearon al extraer: suele estar en la primera o segunda carpeta. Si en el buscador de Godot no aparece, fijate que no estés mirando adentro del .zip sin extraer.</p>
+      </details>
+      <details>
+        <summary>La descarga se corta o tarda muchísimo</summary>
+        <p>Los proyectos pesan más de 1 GB. Usá una conexión estable (mejor por cable o cerca del router) y no cierres la pestaña hasta que termine.</p>
+      </details>
+      <details>
+        <summary>Drive dice "Se superó la cuota de descarga" o pide permiso</summary>
+        <p>Si es la cuota, probá más tarde. Si pide iniciar sesión o solicitar acceso, el archivo quedó mal compartido: avisale al profe.</p>
+      </details>
+      <details>
+        <summary>El editor anda muy lento</summary>
+        <p>Los proyectos 3D necesitan una compu con placa de video decente. Cerrá otros programas y, si usás notebook, enchufala al cargador: muchas notebooks bajan la potencia cuando andan con batería.</p>
+      </details>
+    </div>
+
+    <p style="margin-top:32px"><a class="boton boton--grande" href="../index.html">Ver los juegos</a></p>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p class="pie__enlaces">
+        <a href="ejecutar.html">Cómo jugar</a>
+        <a href="abrir-proyecto.html">Cómo abrir un proyecto</a>
+        <a href="../godot.html">Godot <span data-config="godot.version_corta"></span></a>
+      </p>
+      <p><span data-config="taller">Taller de Godot</span> · Juegos hechos con <a href="https://godotengine.org" target="_blank" rel="noopener">Godot Engine</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/comun.js"></script>
+</body>
+</html>

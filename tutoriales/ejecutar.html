@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo jugar · Galería del Taller de Godot</title>
+  <meta name="description" content="Paso a paso para descargar y abrir los juegos del taller en Windows, aunque aparezca el aviso de archivo peligroso.">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="contenedor barra__interior">
+      <a class="marca" href="../index.html">
+        <span class="marca__icono" aria-hidden="true">🎮</span>
+        <span class="marca__texto" data-config="taller">Taller de Godot</span>
+      </a>
+      <a class="boton boton--godot" href="../godot.html">
+        Godot <span data-config="godot.version_corta"></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="contenedor tutorial">
+    <a class="volver" href="../index.html">← Volver a los juegos</a>
+
+    <h1>🎮 Cómo descargar y jugar</h1>
+    <p class="tutorial__bajada">Paso a paso para abrir los juegos del taller en una computadora con Windows. No hace falta instalar Godot.</p>
+
+    <nav class="indice" aria-label="En esta página">
+      <strong>En esta página</strong>
+      <ol>
+        <li><a href="#por-que">¿Por qué aparece el aviso de "peligroso"?</a></li>
+        <li><a href="#pasos">Paso a paso</a></li>
+        <li><a href="#antivirus">Si el antivirus borra o bloquea el juego</a></li>
+        <li><a href="#problemas">Otros problemas</a></li>
+      </ol>
+    </nav>
+
+    <!-- ===================================================== -->
+    <h2 id="por-que">¿Por qué aparece el aviso de "peligroso"?</h2>
+    <p>Los programas de las empresas tienen una <strong>firma digital</strong>: un certificado que se paga y que le dice a Windows quién hizo el programa. Los juegos del taller los hicieron estudiantes y <strong>no tienen esa firma</strong>, así que Windows no los reconoce y avisa por las dudas.</p>
+    <p>El aviso <strong>no significa que el juego tenga virus</strong>. Significa que Windows no sabe quién lo hizo.</p>
+
+    <div class="nota nota--seguridad">
+      <p><strong>🛡️ Qué hacemos para que sea seguro</strong></p>
+      <p>El profe prueba cada juego y lo revisa con antivirus antes de publicarlo. Además, en la página de cada juego está su código SHA-256, para comprobar que el archivo que bajaste es el mismo que se publicó.</p>
+    </div>
+
+    <div class="nota nota--alerta">
+      <p><strong>⚠️ Ojo:</strong> estos pasos sirven para los juegos de <strong>esta página</strong>. No saltees los avisos de Windows con programas que no sabés de dónde vienen.</p>
+    </div>
+
+    <!-- ===================================================== -->
+    <h2 id="pasos">Paso a paso</h2>
+    <ol class="pasos">
+      <li>
+        <strong>Tocá "Descargar para Windows"</strong>
+        <p>En la página del juego, en el bloque <span class="ui">🎮 Jugar</span>. Se abre Google Drive en otra pestaña.</p>
+      </li>
+
+      <li>
+        <strong>Descargalo desde Google Drive</strong>
+        <p>Tocá el botón de descarga (la flecha hacia abajo, arriba a la derecha).</p>
+        <p>Si el archivo es grande, Drive muestra <em>"No se puede analizar este archivo en busca de virus"</em>. Es normal con archivos de más de 100 MB: tocá <span class="ui">Descargar de todas formas</span>.</p>
+        <figure class="captura-tutorial">
+          <img src="../img/tutoriales/drive-descargar-de-todas-formas.png" alt="Aviso de Google Drive con el botón Descargar de todas formas">
+          <figcaption>El aviso de Google Drive con archivos grandes.</figcaption>
+        </figure>
+      </li>
+
+      <li>
+        <strong>Si el navegador también avisa, elegí "Conservar"</strong>
+        <p>Algunos navegadores dicen que el archivo <em>"no se descarga con frecuencia"</em>.</p>
+        <ul>
+          <li><strong>Chrome:</strong> en la lista de descargas, tocá <span class="ui">Conservar</span>.</li>
+          <li><strong>Edge:</strong> tocá los tres puntos <span class="ui">…</span> → <span class="ui">Conservar</span> → <span class="ui">Mostrar más</span> → <span class="ui">Conservar de todas formas</span>.</li>
+        </ul>
+      </li>
+
+      <li>
+        <strong>Extraé el .zip</strong>
+        <p>Andá a la carpeta <strong>Descargas</strong>, hacé clic derecho sobre el <code>.zip</code> → <span class="ui">Extraer todo…</span> → <span class="ui">Extraer</span>.</p>
+        <p><strong>No abras el juego desde adentro del .zip</strong> (con doble clic sin extraer): puede no funcionar o no guardar las partidas.</p>
+        <figure class="captura-tutorial">
+          <img src="../img/tutoriales/extraer-todo.png" alt="Menú de clic derecho con la opción Extraer todo">
+          <figcaption>Clic derecho sobre el .zip → Extraer todo…</figcaption>
+        </figure>
+      </li>
+
+      <li>
+        <strong>Abrí el juego</strong>
+        <p>Entrá a la carpeta que se creó y hacé doble clic en el archivo <code>.exe</code> (el que tiene el nombre del juego).</p>
+      </li>
+
+      <li>
+        <strong>Si aparece "Windows protegió su PC"</strong>
+        <p>Es el aviso de Windows (se llama SmartScreen). Tocá <span class="ui">Más información</span> y después <span class="ui">Ejecutar de todas formas</span>.</p>
+        <figure class="captura-tutorial">
+          <img src="../img/tutoriales/smartscreen-1.png" alt="Aviso de Windows protegió su PC con el enlace Más información">
+          <figcaption>Primero: tocá "Más información".</figcaption>
+        </figure>
+        <figure class="captura-tutorial">
+          <img src="../img/tutoriales/smartscreen-2.png" alt="Aviso de Windows con el botón Ejecutar de todas formas">
+          <figcaption>Después: tocá "Ejecutar de todas formas".</figcaption>
+        </figure>
+        <p>Windows lo pregunta solo la primera vez. Después el juego abre directo.</p>
+      </li>
+
+      <li>
+        <strong>¡A jugar! 🎉</strong>
+        <p>Los controles están en la página de cada juego y en el archivo <code>LEEME.txt</code> que viene adentro del .zip.</p>
+      </li>
+    </ol>
+
+    <!-- ===================================================== -->
+    <h2 id="antivirus">Si el antivirus borra o bloquea el juego</h2>
+    <p>A veces el antivirus manda el <code>.exe</code> a "cuarentena" (lo esconde o lo borra) porque no lo conoce. Con el antivirus de Windows (<strong>Seguridad de Windows</strong>) se recupera así:</p>
+    <ol class="pasos">
+      <li>
+        <strong>Abrí Seguridad de Windows</strong>
+        <p>Tocá Inicio, escribí <em>Seguridad de Windows</em> y abrilo.</p>
+      </li>
+      <li>
+        <strong>Entrá al historial</strong>
+        <p><span class="ui">Protección contra virus y amenazas</span> → <span class="ui">Historial de protección</span>.</p>
+      </li>
+      <li>
+        <strong>Buscá el juego y permitilo</strong>
+        <p>Tocá el aviso que tiene el nombre del juego → <span class="ui">Acciones</span> → <span class="ui">Restaurar</span> (o <span class="ui">Permitir en el dispositivo</span>).</p>
+      </li>
+    </ol>
+    <div class="nota">
+      <p>Si usás otro antivirus (Avast, AVG, Norton, etc.), buscá en su menú la sección <strong>Cuarentena</strong> o <strong>Baúl de virus</strong> y restaurá el archivo desde ahí. Si no te animás, pedile ayuda a un adulto.</p>
+    </div>
+
+    <!-- ===================================================== -->
+    <h2 id="problemas">Otros problemas</h2>
+    <div class="problemas">
+      <details>
+        <summary>Google Drive dice "Se superó la cuota de descarga"</summary>
+        <p>El archivo se descargó muchas veces en el mismo día y Drive lo frenó por un rato. Probá de nuevo más tarde o al día siguiente, y si sigue pasando avisale al profe.</p>
+      </details>
+      <details>
+        <summary>Drive pide iniciar sesión o "solicitar acceso"</summary>
+        <p>El archivo quedó mal compartido. Avisale al profe para que lo arregle.</p>
+      </details>
+      <details>
+        <summary>El juego abre una ventana negra o se cierra enseguida</summary>
+        <p>Puede que la placa de video de la compu sea vieja o le falten los controladores (drivers). Probá actualizar los controladores de video desde Windows Update. Si no funciona, avisale al profe qué compu tenés.</p>
+      </details>
+      <details>
+        <summary>No hay ningún .exe adentro de la carpeta</summary>
+        <p>Probablemente el antivirus lo borró al extraerlo. Mirá la sección <a href="#antivirus">Si el antivirus borra o bloquea el juego</a>.</p>
+      </details>
+      <details>
+        <summary>Tengo Mac o Linux</summary>
+        <p>Por ahora los juegos se publican solo para Windows. Lo que sí podés hacer es <a href="abrir-proyecto.html">abrir el proyecto en Godot</a> y jugarlo desde ahí con <kbd>F5</kbd>: Godot funciona en Mac y Linux.</p>
+      </details>
+    </div>
+
+    <p style="margin-top:32px"><a class="boton boton--grande" href="../index.html">Ver los juegos</a></p>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p class="pie__enlaces">
+        <a href="ejecutar.html">Cómo jugar</a>
+        <a href="abrir-proyecto.html">Cómo abrir un proyecto</a>
+        <a href="../godot.html">Godot <span data-config="godot.version_corta"></span></a>
+      </p>
+      <p><span data-config="taller">Taller de Godot</span> · Juegos hechos con <a href="https://godotengine.org" target="_blank" rel="noopener">Godot Engine</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/comun.js"></script>
+</body>
+</html>

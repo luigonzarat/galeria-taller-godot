@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Godot del taller · Galería del Taller de Godot</title>
+  <meta name="description" content="La versión de Godot que usamos en el taller, con el link de descarga y cómo dejarla lista.">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="contenedor barra__interior">
+      <a class="marca" href="index.html">
+        <span class="marca__icono" aria-hidden="true">🎮</span>
+        <span class="marca__texto" data-config="taller">Taller de Godot</span>
+      </a>
+      <a class="boton boton--godot" href="godot.html">
+        Godot <span data-config="godot.version_corta"></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="contenedor tutorial">
+    <a class="volver" href="index.html">← Volver a los juegos</a>
+
+    <h1>Godot del taller</h1>
+    <p class="tutorial__bajada">Esta es la versión que usamos en clase. Para abrir los proyectos de la galería, usá exactamente esta.</p>
+
+    <section class="version-grande" aria-label="Versión del taller">
+      <div>
+        <p class="version-grande__numero">Godot <span data-config="godot.version_corta"></span></p>
+        <p>Edición <strong data-config="godot.edicion"></strong> · <span data-config="godot.version"></span></p>
+      </div>
+      <a class="boton boton--grande" data-godot-link href="https://godotengine.org/download/archive/" target="_blank" rel="noopener">Ir a la descarga oficial</a>
+    </section>
+
+    <div class="nota nota--alerta">
+      <p><strong>⚠️ Elegí la edición "Standard", no ".NET"</strong></p>
+      <p>En la página de descarga aparecen las dos. La .NET es para programar en C# y no la usamos: en el taller programamos en GDScript.</p>
+    </div>
+
+    <h2>Cómo dejarlo listo en Windows</h2>
+    <ol class="pasos">
+      <li>
+        <strong>Entrá a la descarga oficial</strong>
+        <p>Tocá <span class="ui">Ir a la descarga oficial</span>. Se abre la página de Godot <span data-config="godot.version_corta"></span> en godotengine.org (la página oficial; no lo bajes de otros sitios).</p>
+      </li>
+      <li>
+        <strong>Bajá la versión para Windows, edición Standard</strong>
+        <p>Buscá la sección de <strong>Windows</strong> y descargá la opción <strong>Standard</strong> de 64 bits (<em>x86_64</em>). Se descarga un <code>.zip</code>.</p>
+        <figure class="captura-tutorial">
+          <img src="img/tutoriales/godot-descarga.png" alt="Página de descarga de Godot con la opción Standard para Windows marcada">
+          <figcaption>La opción correcta: Windows, Standard, 64 bits.</figcaption>
+        </figure>
+      </li>
+      <li>
+        <strong>Extraelo en una carpeta fija</strong>
+        <p>Creá la carpeta <code>C:\Godot</code>, y extraé ahí el .zip (clic derecho → <span class="ui">Extraer todo…</span>).</p>
+        <p><strong>Godot no se instala</strong>: es un programa que se abre directamente desde la carpeta.</p>
+      </li>
+      <li>
+        <strong>Abrí Godot</strong>
+        <p>Hacé doble clic en <code>Godot_v<span data-config="godot.version"></span>_win64.exe</code>. Hay otro archivo que termina en <code>_console.exe</code>: ese abre Godot con una ventana negra de mensajes extra, no hace falta.</p>
+      </li>
+      <li>
+        <strong>Dejalo a mano</strong>
+        <p>Con Godot abierto, hacé clic derecho en su ícono de la barra de tareas → <span class="ui">Anclar a la barra de tareas</span>. Así no tenés que buscar la carpeta cada vez.</p>
+      </li>
+    </ol>
+
+    <h2>Preguntas frecuentes</h2>
+    <div class="problemas">
+      <details>
+        <summary>Ya tengo otra versión de Godot, ¿la tengo que borrar?</summary>
+        <p>No. Podés tener varias versiones a la vez: cada una es una carpeta distinta. Solo fijate de abrir los proyectos del taller con la <span data-config="godot.version_corta"></span>.</p>
+      </details>
+      <details>
+        <summary>¿Cómo sé qué versión estoy usando?</summary>
+        <p>En el Administrador de proyectos la versión aparece abajo a la derecha. En el editor, en el menú <span class="ui">Ayuda</span> → <span class="ui">Acerca de Godot</span>.</p>
+      </details>
+      <details>
+        <summary>¿Funciona en Mac o Linux?</summary>
+        <p>Sí. En la misma página de descarga están las versiones para macOS y Linux. Elegí también la edición Standard.</p>
+      </details>
+      <details>
+        <summary>¿Es gratis?</summary>
+        <p>Sí. Godot es gratuito y de código abierto, también para hacer juegos y publicarlos.</p>
+      </details>
+    </div>
+
+    <h2>¿Y ahora?</h2>
+    <p><a href="tutoriales/abrir-proyecto.html">Cómo abrir el proyecto de un juego de la galería →</a></p>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p class="pie__enlaces">
+        <a href="tutoriales/ejecutar.html">Cómo jugar</a>
+        <a href="tutoriales/abrir-proyecto.html">Cómo abrir un proyecto</a>
+        <a href="godot.html">Godot <span data-config="godot.version_corta"></span></a>
+      </p>
+      <p><span data-config="taller">Taller de Godot</span> · Juegos hechos con <a href="https://godotengine.org" target="_blank" rel="noopener">Godot Engine</a></p>
+    </div>
+  </footer>
+
+  <script src="js/comun.js"></script>
+</body>
+</html>
