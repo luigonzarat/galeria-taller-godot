@@ -1,5 +1,7 @@
 # 🎮 Galería de juegos del Taller de Godot
 
+🌐 **Web publicada:** <https://luigonzarat.github.io/galeria-taller-godot/>
+
 Página web para publicar los juegos 3D creados por los alumnos del taller de videojuegos con **Godot**.
 Cada juego se puede **descargar para jugar** (ejecutable) y **descargar para editar** (proyecto de Godot), con tutoriales paso a paso para ambos casos.
 
@@ -102,7 +104,7 @@ Ver [`PLAN.md`](PLAN.md) para las fases y tareas.
 - [x] Fase 1 — Esqueleto del sitio
 - [x] Fase 2 — Ficha de cada juego
 - [x] Fase 3 — Tutoriales (faltan las capturas de pantalla, ver PLAN.md)
-- [ ] Fase 4 — Publicación
+- [~] Fase 4 — Publicación (web online; falta subir el primer juego real y probar en otra PC)
 - [ ] Fase 5 — Pulido
 - [ ] Fase 6 — Extras (versión web de los juegos, Linux/Mac, automatización)
 

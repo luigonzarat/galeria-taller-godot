@@ -160,7 +160,8 @@ Juegos/
 - [ ] Probar los tutoriales con un alumno que no los haya visto y corregir lo que no se entienda.
 
 ### Fase 4 — Publicación
-- [ ] Subir el repo a GitHub y activar **GitHub Pages** (Settings → Pages → rama `main`).
+- [x] Repo publicado en GitHub (`luigonzarat/galeria-taller-godot`) con **GitHub Pages** desde la rama `main`: <https://luigonzarat.github.io/galeria-taller-godot/>
+- [x] `docs/como-publicar-un-juego.md`: checklist completo para el profe.
 - [ ] Subir los dos `.zip` de un juego real a Drive y probar los links **en una ventana de incógnito** (sin sesión de Google) para confirmar que se pueden descargar.
 - [ ] Probar el recorrido completo en una PC "limpia" (ej. la de casa de un alumno).
 
