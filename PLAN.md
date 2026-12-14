@@ -150,13 +150,13 @@ Juegos/
 - [x] **`tutoriales/abrir-proyecto.html`**: misma versión de Godot, espacio libre, descarga desde Drive, extraer en ruta corta, Importar → `project.godot`, primera carga lenta, probar con F5, y problemas frecuentes (aviso de conversión de versión: **cancelar**).
 - [x] **`godot.html`**: versión 4.5.1 grande, botón a la descarga oficial, aviso Standard vs .NET, cómo dejarlo listo en Windows y preguntas frecuentes.
 - [x] El botón de la barra superior y el pie de todas las páginas llevan a `godot.html` y a los tutoriales.
-- [~] **Capturas de pantalla** en `img/tutoriales/` (mientras falte una, la página muestra un recuadro "📷 Captura pendiente"):
+- [x] **Capturas de pantalla** en `img/tutoriales/` (mientras falte una, la página muestra un recuadro "📷 Captura pendiente"):
   - [x] `smartscreen-1.png` — "Windows protegió su PC" con "Más información".
   - [x] `smartscreen-2.png` — el mismo aviso con el botón "Ejecutar de todas formas".
   - [x] `godot-descarga.png` — página de descarga de Godot 4.5.1 con Windows / Standard marcado.
   - [x] `godot-importar.png` — Administrador de proyectos de Godot con el botón "Importar".
   - [x] `drive-descargar-de-todas-formas.png` — aviso de Drive con archivos grandes ("Descargar de todos modos").
-  - [ ] `extraer-todo.png` — clic derecho sobre un .zip → "Extraer todo…". Sacarla en una compu **sin WinRAR** (en la del taller WinRAR desactiva el extractor de Windows), por ejemplo durante la prueba en otra PC.
+  - [x] `extraer-todo.png`, `extraer-destino.png` y `extraer-examinar.png` — clic derecho → "Extraer todo…" y la ventana para elegir carpeta (sacadas en Windows 11 sin WinRAR).
 - [ ] Probar los tutoriales con un alumno que no los haya visto y corregir lo que no se entienda.
 
 ### Fase 4 — Publicación
