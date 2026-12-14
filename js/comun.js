@@ -79,7 +79,9 @@ function versionCorta(version) {
 }
 
 function llenarEtiquetas(contenedor, juego) {
+  if (juego.genero) contenedor.append(crear("span", "etiqueta etiqueta--genero", juego.genero));
   if (juego.anio) contenedor.append(crear("span", "etiqueta", String(juego.anio)));
+  if (juego.curso) contenedor.append(crear("span", "etiqueta", juego.curso));
   if (juego.godot_version) {
     contenedor.append(crear("span", "etiqueta", "Godot " + versionCorta(juego.godot_version)));
   }

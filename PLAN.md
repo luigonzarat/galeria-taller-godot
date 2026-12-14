@@ -166,10 +166,12 @@ Juegos/
 - [ ] Probar el recorrido completo en una PC "limpia" (ej. la de casa de un alumno).
 
 ### Fase 5 — Pulido
-- [ ] Filtros/búsqueda por año, curso o género.
-- [ ] Página "Sobre el taller".
-- [ ] Imagen para compartir en redes (Open Graph).
-- [ ] Accesibilidad: textos alternativos en imágenes, contraste, navegación con teclado.
+- [x] Búsqueda (título, autor, descripción; sin importar tildes) y filtros por año, género y curso. Cada filtro aparece solo cuando hay 2 o más valores distintos; la barra entera aparece cuando hay 2 o más juegos.
+- [x] Campos opcionales nuevos en `juegos.json`: `genero` (se muestra como etiqueta destacada) y `curso`.
+- [x] Página `sobre.html` ("Sobre el taller"), enlazada desde el pie de todas las páginas. **El texto es un punto de partida: editarlo** (dónde, edades, cómo anotarse…).
+- [x] Imagen para compartir en redes (`img/compartir.jpg`, 1200×630) y etiquetas Open Graph en todas las páginas.
+- [x] Ícono de pestaña (`img/icono.svg`).
+- [x] Accesibilidad: enlace "Saltar al contenido", foco visible con teclado, colores con contraste AA (4.5:1 o más), respeta "reducir movimiento", textos alternativos en imágenes, avisos de búsqueda leídos por lectores de pantalla.
 
 ### Fase 6 — Opcional / futuro
 - [ ] **Exportación web (HTML5)** de los juegos para jugarlos en el navegador sin descargar nada (evita el problema del aviso de Windows). Ojo: con GitHub Pages los juegos de Godot 4 necesitan activar la opción de exportación sin hilos ("Thread Support" desactivado).

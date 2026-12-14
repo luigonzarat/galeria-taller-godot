@@ -32,6 +32,7 @@ Cada juego se puede **descargar para jugar** (ejecutable) y **descargar para edi
 ├─ index.html               Catálogo de juegos
 ├─ juego.html               Ficha de un juego (juego.html?id=...)
 ├─ godot.html               Versión de Godot del taller
+├─ sobre.html               Sobre el taller (texto para editar)
 ├─ tutoriales/
 │  ├─ ejecutar.html         Cómo jugar (aviso de Windows / antivirus)
 │  └─ abrir-proyecto.html   Cómo abrir el proyecto en Godot
@@ -44,7 +45,7 @@ Cada juego se puede **descargar para jugar** (ejecutable) y **descargar para edi
 │  ├─ config.json           Versión de Godot y datos del taller
 │  └─ juegos.json           Lista de juegos
 ├─ juegos/<id>/             Portada y capturas de cada juego
-├─ img/tutoriales/          Capturas para los tutoriales
+├─ img/                     Ícono, imagen para compartir y capturas de los tutoriales
 ├─ plantillas/              Bloque de ejemplo para agregar un juego
 ├─ docs/                    Guías para el profe
 └─ PLAN.md                  Plan de trabajo por fases
@@ -105,7 +106,7 @@ Ver [`PLAN.md`](PLAN.md) para las fases y tareas.
 - [x] Fase 2 — Ficha de cada juego
 - [x] Fase 3 — Tutoriales (faltan las capturas de pantalla, ver PLAN.md)
 - [~] Fase 4 — Publicación (web online; falta subir el primer juego real y probar en otra PC)
-- [ ] Fase 5 — Pulido
+- [x] Fase 5 — Pulido
 - [ ] Fase 6 — Extras (versión web de los juegos, Linux/Mac, automatización)
 
 ## 📄 Licencia

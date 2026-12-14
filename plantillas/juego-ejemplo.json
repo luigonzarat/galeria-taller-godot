@@ -3,6 +3,8 @@
   "titulo": "Nombre del Juego",
   "autores": ["Nombre I."],
   "anio": 2026,
+  "genero": "Aventura",
+  "curso": "",
   "descripcion": "Una o dos oraciones sobre de qué se trata el juego.",
   "controles": "WASD para moverse, Espacio para saltar, Esc para pausar.",
   "portada": "juegos/nombre-del-juego/portada.jpg",

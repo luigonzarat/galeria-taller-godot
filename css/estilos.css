@@ -12,6 +12,10 @@
   --principal: #478cbf;        /* azul Godot */
   --principal-oscuro: #2f6d9c;
   --acento: #ff8c42;
+  --enlace: #2f6d9c;           /* azul más oscuro: se lee mejor sobre fondo claro */
+  --boton: #2f6d9c;
+  --boton-hover: #245a82;
+  --acento-texto: #b4500d;     /* naranja oscuro para texto */
   --sombra: 0 2px 10px rgba(20, 30, 50, 0.08);
   --sombra-hover: 0 8px 24px rgba(20, 30, 50, 0.16);
   --radio: 14px;
@@ -27,12 +31,17 @@
     --texto-suave: #9aa5b8;
     --principal: #5fa3d6;
     --principal-oscuro: #478cbf;
+    --enlace: #7db8e3;
+    --acento-texto: #ff9d5c;
     --sombra: 0 2px 10px rgba(0, 0, 0, 0.35);
     --sombra-hover: 0 8px 24px rgba(0, 0, 0, 0.5);
   }
 }
 
 * { box-sizing: border-box; }
+
+/* Que el atributo hidden gane siempre, aunque la clase tenga display */
+[hidden] { display: none !important; }
 
 body {
   margin: 0;
@@ -42,13 +51,37 @@ body {
   line-height: 1.5;
 }
 
-a { color: var(--principal); }
+a { color: var(--enlace); }
 
 .contenedor {
   width: 100%;
   max-width: 1100px;
   margin: 0 auto;
   padding: 0 16px;
+}
+
+/* ---------- Accesibilidad ---------- */
+:focus-visible {
+  outline: 3px solid var(--acento);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+.saltar {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--boton);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.saltar:focus { top: 12px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+  .boton:hover, .tarjeta__enlace:hover { transform: none; }
 }
 
 /* ---------- Barra superior ---------- */
@@ -97,13 +130,13 @@ a { color: var(--principal); }
 }
 .boton:hover { transform: translateY(-1px); }
 .boton--godot {
-  background: var(--principal);
+  background: var(--boton);
   color: #fff;
 }
-.boton--godot:hover { background: var(--principal-oscuro); }
+.boton--godot:hover { background: var(--boton-hover); }
 .boton--secundario {
-  border: 2px solid var(--principal);
-  color: var(--principal);
+  border: 2px solid var(--enlace);
+  color: var(--enlace);
   background: transparent;
 }
 
@@ -158,6 +191,41 @@ a { color: var(--principal); }
 
 .estado {
   color: var(--texto-suave);
+}
+
+/* Búsqueda y filtros */
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin: 16px 0 4px;
+}
+.filtros label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--texto-suave);
+}
+.filtros input,
+.filtros select {
+  font: inherit;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--borde);
+  background: var(--superficie);
+  color: var(--texto);
+}
+.filtros__buscar { flex: 1 1 240px; }
+.filtros__buscar input { width: 100%; }
+.filtros__campo { flex: 0 1 160px; }
+.filtros__campo select { width: 100%; }
+.filtros .boton--chico { padding: 9px 12px; }
+.etiqueta--genero {
+  background: var(--boton);
+  border-color: var(--boton);
+  color: #fff;
 }
 .estado--error {
   padding: 16px;
@@ -335,7 +403,7 @@ a { color: var(--principal); }
   box-shadow: var(--sombra);
 }
 .bloque--editar { border-top-color: var(--acento); }
-.bloque--editar .boton--secundario { border-color: var(--acento); color: var(--acento); }
+.bloque--editar .boton--secundario { border-color: var(--acento-texto); color: var(--acento-texto); }
 .bloque p { margin: 0; }
 .bloque__dato { color: var(--texto-suave); font-size: 0.9rem; }
 .bloque__aviso {
@@ -358,10 +426,10 @@ a { color: var(--principal); }
 .boton--grande {
   padding: 14px 20px;
   font-size: 1.05rem;
-  background: var(--principal);
+  background: var(--boton);
   color: #fff;
 }
-.boton--grande:hover { background: var(--principal-oscuro); }
+.boton--grande:hover { background: var(--boton-hover); }
 .boton--grande.boton--secundario { background: transparent; }
 .boton--desactivado,
 .boton--desactivado:hover {
@@ -459,7 +527,7 @@ a { color: var(--principal); }
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: var(--principal);
+  background: var(--boton);
   color: #fff;
   font-weight: 700;
 }

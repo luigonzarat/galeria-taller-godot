@@ -55,6 +55,7 @@ Get-FileHash .\<id>.exe -Algorithm SHA256
   - `captura-1.jpg`, `captura-2.jpg`… — opcionales.
 - [ ] Abrir `data/juegos.json` y agregar un bloque copiado de `plantillas/juego-ejemplo.json`. Completar:
   - `id`, `titulo`, `autores` (solo nombre + inicial o apodo), `anio`, `descripcion`, `controles`
+  - `genero` (ej. `"Terror"`, `"Aventura"`, `"Plataformas"`) y `curso` (opcional, ej. `"Grupo A"`): sirven para los filtros de la galería. Escribilos siempre igual para que se agrupen bien.
   - `portada` y `capturas` con las rutas del paso anterior
   - `ejecutable.windows` y `proyecto.url` con los links de Drive
   - `ejecutable.sha256` con el código del paso 4
