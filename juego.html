@@ -66,10 +66,17 @@
         <!-- JUGAR -->
         <section class="bloque bloque--jugar" aria-labelledby="titulo-jugar">
           <h2 id="titulo-jugar"><span aria-hidden="true">🎮</span> Jugar</h2>
+          <div id="online" class="online" hidden>
+            <a class="boton boton--grande boton--online" id="boton-web" target="_blank" rel="noopener">▶ Jugar en el navegador</a>
+            <p class="bloque__dato" id="dato-web"></p>
+            <p class="online__separador"><span>o descargalo</span></p>
+          </div>
+
           <p>Descargá el juego listo para jugar en <strong>Windows</strong>. No hace falta instalar Godot.</p>
 
           <a class="boton boton--grande" id="boton-ejecutable" target="_blank" rel="noopener">Descargar para Windows</a>
           <p class="bloque__dato" id="tamanio-ejecutable"></p>
+          <p class="bloque__dato" id="linux" hidden>¿Usás Linux? <a id="boton-linux" target="_blank" rel="noopener">Descargar para Linux</a> <span id="tamanio-linux"></span></p>
 
           <div class="bloque__aviso">
             <strong>¿Windows dice que el archivo es peligroso?</strong>

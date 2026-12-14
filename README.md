@@ -47,6 +47,8 @@ Cada juego se puede **descargar para jugar** (ejecutable) y **descargar para edi
 ├─ juegos/<id>/             Portada y capturas de cada juego
 ├─ img/                     Ícono, imagen para compartir y capturas de los tutoriales
 ├─ plantillas/              Bloque de ejemplo para agregar un juego
+├─ herramientas/
+│  └─ preparar_juego.py     Exporta un juego y arma los zip automáticamente
 ├─ docs/                    Guías para el profe
 └─ PLAN.md                  Plan de trabajo por fases
 ```
@@ -62,6 +64,16 @@ python -m http.server 8000
 Y abrí <http://localhost:8000>. (Alternativa: extensión **Live Server** de VS Code.)
 
 ## ➕ Cómo agregar un juego (resumen)
+
+**La forma rápida** (hace la exportación, los zip, el SHA-256 y la portada):
+
+```powershell
+python herramientas\preparar_juego.py "C:\ruta\al\proyecto" --portada --agregar
+```
+
+Después subí los zip de `C:\Godot\ParaDrive\<id>\` a Drive y completá los links y los datos en `data/juegos.json`.
+
+**Paso a paso a mano:**
 
 1. Abrir el proyecto del alumno con Godot 4.5.1 y probarlo.
 2. Exportar para Windows (**Proyecto → Exportar → Windows Desktop**) con **"Embed PCK"** activado.
@@ -107,7 +119,7 @@ Ver [`PLAN.md`](PLAN.md) para las fases y tareas.
 - [x] Fase 3 — Tutoriales (faltan las capturas de pantalla, ver PLAN.md)
 - [~] Fase 4 — Publicación (web online; falta subir el primer juego real y probar en otra PC)
 - [x] Fase 5 — Pulido
-- [ ] Fase 6 — Extras (versión web de los juegos, Linux/Mac, automatización)
+- [~] Fase 6 — Extras: automatización, Linux y web listos; faltan itch.io y el formulario
 
 ## 📄 Licencia
 

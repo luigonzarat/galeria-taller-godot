@@ -60,8 +60,23 @@ function llenarFicha(juego, config) {
     );
   }
 
+  // Jugar en el navegador (si hay versión web publicada)
+  const web = juego.web || {};
+  if (!linkPendiente(web.url)) {
+    $("online").hidden = false;
+    $("boton-web").href = web.url;
+    $("dato-web").textContent =
+      "Necesita teclado y mouse (no anda en celulares)." +
+      (web.tamanio ? ` La primera vez descarga ${web.tamanio}, puede tardar.` : "");
+  }
+
   // Jugar
   const ejecutable = juego.ejecutable || {};
+  if (!linkPendiente(ejecutable.linux)) {
+    $("linux").hidden = false;
+    $("boton-linux").href = ejecutable.linux;
+    $("tamanio-linux").textContent = ejecutable.tamanio_linux ? `(${ejecutable.tamanio_linux})` : "";
+  }
   prepararDescarga($("boton-ejecutable"), ejecutable.windows, "Descargar para Windows");
   $("tamanio-ejecutable").textContent = ejecutable.tamanio ? "Tamaño: " + ejecutable.tamanio + " (.zip)" : "";
 

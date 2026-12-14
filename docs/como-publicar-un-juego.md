@@ -2,6 +2,20 @@
 
 Checklist para el profe. Seguilo en orden cada vez que sumes un juego.
 
+> ⚡ **Atajo:** los pasos 2, 3 y 4 (exportar, armar los zip y calcular el SHA-256) los hace solo el programa `herramientas/preparar_juego.py`. Desde la carpeta de la galería, en PowerShell:
+>
+> ```powershell
+> python herramientas\preparar_juego.py "C:\Users\MiniLab\Documents\Proyectos-alumnos\nombre-del-juego" --portada --agregar
+> ```
+>
+> - Deja los zip en `C:\Godot\ParaDrive\<id>\`, listos para subir a Drive.
+> - `--portada` abre el juego 8 segundos y guarda una imagen como portada.
+> - `--agregar` carga el juego en `data/juegos.json` (no pisa links ni textos que ya estén).
+> - `--linux` y `--web` exportan también para Linux y para el navegador.
+> - Si querés un `LEEME.txt` propio, escribilo en `C:\Godot\Exportados\<id>\LEEME.txt` y volvé a correr el programa.
+>
+> Después solo falta el paso 5 (subir a Drive) y completar en el JSON los links, autores, descripción, controles y género.
+
 ## 1. Recibir y probar el proyecto
 
 - [ ] Pedirle al alumno la **carpeta completa** del proyecto (la que tiene `project.godot`).
@@ -76,6 +90,15 @@ git push
 ```
 
 - [ ] Esperar 1–2 minutos y revisar la web publicada.
+
+## Versión para jugar en el navegador (opcional)
+
+- Exportar con `--web`. Queda la carpeta `C:\Godot\Exportados\<id>\web\` y el zip `<id>-web.zip`.
+- **Probarla antes:** en PowerShell, `python -m http.server 8001 --directory C:\Godot\Exportados\<id>\web` y abrir <http://localhost:8001>. Si anda lenta en las compus del taller, mejor no publicarla.
+- **Dónde publicarla:**
+  - Si ningún archivo de la carpeta `web` pesa más de **100 MB**: copiar la carpeta a `juegos/<id>/web/` de la galería y poner en el JSON `"web": { "url": "juegos/<id>/web/index.html", ... }`.
+  - Si algún archivo pesa más (pasa con juegos 3D grandes): subir `<id>-web.zip` a **itch.io** como juego HTML ("This file will be played in the browser") y poner el link de itch.io en `web.url`.
+- Con `web.url` cargado, la ficha muestra el botón verde **"▶ Jugar en el navegador"**.
 
 ## Actualizar un juego ya publicado
 

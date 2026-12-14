@@ -431,6 +431,23 @@ a { color: var(--enlace); }
 }
 .boton--grande:hover { background: var(--boton-hover); }
 .boton--grande.boton--secundario { background: transparent; }
+.boton--online,
+.boton--online:hover { background: #267a4b; } /* verde: contraste 5:1 con texto blanco */
+.boton--online:hover { filter: brightness(0.92); }
+.online { display: flex; flex-direction: column; gap: 8px; }
+.online__separador {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--texto-suave);
+  font-size: 0.85rem;
+}
+.online__separador::before,
+.online__separador::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--borde);
+}
 .boton--desactivado,
 .boton--desactivado:hover {
   background: var(--borde) !important;

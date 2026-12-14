@@ -174,11 +174,15 @@ Juegos/
 - [x] Accesibilidad: enlace "Saltar al contenido", foco visible con teclado, colores con contraste AA (4.5:1 o más), respeta "reducir movimiento", textos alternativos en imágenes, avisos de búsqueda leídos por lectores de pantalla.
 
 ### Fase 6 — Opcional / futuro
-- [ ] **Exportación web (HTML5)** de los juegos para jugarlos en el navegador sin descargar nada (evita el problema del aviso de Windows). Ojo: con GitHub Pages los juegos de Godot 4 necesitan activar la opción de exportación sin hilos ("Thread Support" desactivado).
-- [ ] Builds para Linux / macOS.
-- [ ] Script que arme los `.zip` y calcule el SHA-256 automáticamente.
-- [ ] Formulario para que los alumnos envíen sus juegos (Google Form → el profe revisa y publica).
-- [ ] Alternativa: publicar también en **itch.io** (página del taller) y linkear desde la web.
+- [x] **Programa `herramientas/preparar_juego.py`**: revisa la versión, crea la configuración de exportación, exporta (Windows y opcionalmente Linux y Web), arma los zip (el proyecto sin `.godot`), calcula el SHA-256, saca la portada y carga el juego en `juegos.json` sin pisar lo ya escrito. Probado con *Slender Lucho TT*.
+- [x] Godot 4.5.1 y sus plantillas de exportación instalados en esta compu (`C:\Godot\4.5.1`).
+- [x] **Builds para Linux**: la ficha muestra "¿Usás Linux? Descargar para Linux" cuando hay link (`ejecutable.linux`).
+- [x] **Exportación web**: funciona (sin hilos y con soporte de extensiones, para que ande en GitHub Pages e itch.io). La ficha muestra el botón **"▶ Jugar en el navegador"** cuando hay `web.url`.
+  - Prueba con *Slender Lucho TT* en esta compu (Intel HD 530): **Windows ≈ 45 FPS, navegador ≈ 2 FPS** → la versión web de este juego **no es jugable** acá; no publicarla por ahora. Para juegos más livianos sí conviene.
+  - Su `index.pck` pesa 112 MB: supera el límite de 100 MB por archivo de GitHub Pages → los juegos grandes van a **itch.io**; los chicos, dentro de la galería (`juegos/<id>/web/`).
+- [ ] macOS: se puede exportar desde Windows, pero sin firma de Apple el Mac lo bloquea como "dañado" y hay que usar la Terminal para abrirlo. **No recomendado** por ahora: a quien tenga Mac, mandarlo a abrir el proyecto en Godot.
+- [ ] Formulario para que los alumnos envíen sus juegos (Google Form con subida de archivos → el profe revisa y publica).
+- [ ] Crear la página del taller en **itch.io** (cuenta del profe) para las versiones web de juegos grandes.
 
 ## 6. Checklist para publicar un juego (resumen; detalle en `docs/como-publicar-un-juego.md`)
 
