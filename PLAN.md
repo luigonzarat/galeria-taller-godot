@@ -32,7 +32,7 @@ Una página web donde el profe publica los juegos 3D hechos por sus alumnos en G
   ```
 - **Permisos:** compartir **cada archivo o la carpeta** como *"Cualquier persona con el enlace" → "Lector"*. Si no, al alumno le va a pedir que inicie sesión o que solicite acceso.
 - **Qué link usar:** el normal de "Copiar enlace" (`https://drive.google.com/file/d/ID/view`). No conviene armar un link de descarga directa: con archivos grandes Drive igual muestra una página intermedia.
-- **Aviso de Drive con archivos grandes:** con archivos de más de ~100 MB, Drive muestra *"No se puede analizar este archivo en busca de virus"*. Hay que tocar **"Descargar de todas formas"**. Esto va en los dos tutoriales, con captura.
+- **Aviso de Drive con archivos grandes:** con archivos de más de ~100 MB, Drive muestra *"Google Drive no puede analizar este archivo en busca de virus"*. Hay que tocar **"Descargar de todos modos"**. Esto va en los dos tutoriales, con captura.
 - **Límite de descargas:** si un archivo se descarga muchísimas veces en un día, Drive puede bloquearlo por unas horas (*"Se superó la cuota de descarga"*). Con un taller no debería pasar. Si pasa, se espera 24 h o se sube una copia.
 - **No mover ni reemplazar los archivos** sin actualizar el link: si borrás un archivo y lo subís de nuevo, cambia el ID y el link de la web deja de andar. Para actualizar un juego, usá **"Administrar versiones" → "Subir nueva versión"** (clic derecho sobre el archivo). Así el link no cambia.
 - **Ejecutables:** también pueden ir a Drive (todo en un mismo lugar, más simple). GitHub Releases sigue siendo una alternativa si en algún momento Drive bloquea un `.exe`.
@@ -146,7 +146,7 @@ Juegos/
 - [x] Mensaje claro si el `id` no existe.
 
 ### Fase 3 — Tutoriales
-- [x] **`tutoriales/ejecutar.html`**: por qué aparece el aviso (no hay firma digital), descarga desde Drive ("Descargar de todas formas"), aviso del navegador ("Conservar"), extraer el .zip, SmartScreen ("Más información" → "Ejecutar de todas formas"), cómo recuperar el juego si el antivirus lo pone en cuarentena, y problemas frecuentes.
+- [x] **`tutoriales/ejecutar.html`**: por qué aparece el aviso (no hay firma digital), descarga desde Drive ("Descargar de todos modos"), aviso del navegador ("Conservar"), extraer el .zip, SmartScreen ("Más información" → "Ejecutar de todas formas"), cómo recuperar el juego si el antivirus lo pone en cuarentena, y problemas frecuentes.
 - [x] **`tutoriales/abrir-proyecto.html`**: misma versión de Godot, espacio libre, descarga desde Drive, extraer en ruta corta, Importar → `project.godot`, primera carga lenta, probar con F5, y problemas frecuentes (aviso de conversión de versión: **cancelar**).
 - [x] **`godot.html`**: versión 4.5.1 grande, botón a la descarga oficial, aviso Standard vs .NET, cómo dejarlo listo en Windows y preguntas frecuentes.
 - [x] El botón de la barra superior y el pie de todas las páginas llevan a `godot.html` y a los tutoriales.
@@ -155,7 +155,7 @@ Juegos/
   - [x] `smartscreen-2.png` — el mismo aviso con el botón "Ejecutar de todas formas".
   - [x] `godot-descarga.png` — página de descarga de Godot 4.5.1 con Windows / Standard marcado.
   - [x] `godot-importar.png` — Administrador de proyectos de Godot con el botón "Importar".
-  - [ ] `drive-descargar-de-todas-formas.png` — aviso de Drive con archivos grandes. Se saca cuando haya un juego de más de 100 MB subido a Drive.
+  - [x] `drive-descargar-de-todas-formas.png` — aviso de Drive con archivos grandes ("Descargar de todos modos").
   - [ ] `extraer-todo.png` — clic derecho sobre un .zip → "Extraer todo…". Sacarla en una compu **sin WinRAR** (en la del taller WinRAR desactiva el extractor de Windows), por ejemplo durante la prueba en otra PC.
 - [ ] Probar los tutoriales con un alumno que no los haya visto y corregir lo que no se entienda.
 
