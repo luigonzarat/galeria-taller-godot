@@ -150,13 +150,13 @@ Juegos/
 - [x] **`tutoriales/abrir-proyecto.html`**: misma versión de Godot, espacio libre, descarga desde Drive, extraer en ruta corta, Importar → `project.godot`, primera carga lenta, probar con F5, y problemas frecuentes (aviso de conversión de versión: **cancelar**).
 - [x] **`godot.html`**: versión 4.5.1 grande, botón a la descarga oficial, aviso Standard vs .NET, cómo dejarlo listo en Windows y preguntas frecuentes.
 - [x] El botón de la barra superior y el pie de todas las páginas llevan a `godot.html` y a los tutoriales.
-- [ ] **Sacar las capturas de pantalla** y guardarlas en `img/tutoriales/` con estos nombres (mientras falten, la página muestra un recuadro "📷 Captura pendiente"):
-  - `drive-descargar-de-todas-formas.png` — aviso de Drive con archivos grandes.
-  - `extraer-todo.png` — clic derecho sobre un .zip → "Extraer todo…".
-  - `smartscreen-1.png` — "Windows protegió su PC" con "Más información".
-  - `smartscreen-2.png` — el mismo aviso con el botón "Ejecutar de todas formas".
-  - `godot-descarga.png` — página de descarga de Godot 4.5.1 con Windows / Standard marcado.
-  - `godot-importar.png` — Administrador de proyectos de Godot con el botón "Importar".
+- [~] **Capturas de pantalla** en `img/tutoriales/` (mientras falte una, la página muestra un recuadro "📷 Captura pendiente"):
+  - [x] `smartscreen-1.png` — "Windows protegió su PC" con "Más información".
+  - [x] `smartscreen-2.png` — el mismo aviso con el botón "Ejecutar de todas formas".
+  - [x] `godot-descarga.png` — página de descarga de Godot 4.5.1 con Windows / Standard marcado.
+  - [x] `godot-importar.png` — Administrador de proyectos de Godot con el botón "Importar".
+  - [ ] `drive-descargar-de-todas-formas.png` — aviso de Drive con archivos grandes. Se saca cuando haya un juego de más de 100 MB subido a Drive.
+  - [ ] `extraer-todo.png` — clic derecho sobre un .zip → "Extraer todo…". Sacarla en una compu **sin WinRAR** (en la del taller WinRAR desactiva el extractor de Windows), por ejemplo durante la prueba en otra PC.
 - [ ] Probar los tutoriales con un alumno que no los haya visto y corregir lo que no se entienda.
 
 ### Fase 4 — Publicación

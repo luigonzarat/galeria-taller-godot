@@ -116,7 +116,7 @@ Ver [`PLAN.md`](PLAN.md) para las fases y tareas.
 - [ ] Fase 0 — Preparación
 - [x] Fase 1 — Esqueleto del sitio
 - [x] Fase 2 — Ficha de cada juego
-- [x] Fase 3 — Tutoriales (faltan las capturas de pantalla, ver PLAN.md)
+- [x] Fase 3 — Tutoriales (faltan 2 capturas: Drive y "Extraer todo", ver PLAN.md)
 - [~] Fase 4 — Publicación (web online; falta subir el primer juego real y probar en otra PC)
 - [x] Fase 5 — Pulido
 - [~] Fase 6 — Extras: automatización, Linux y web listos; faltan itch.io y el formulario
