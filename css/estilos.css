@@ -660,3 +660,9 @@ kbd, .ui {
   gap: 6px;
 }
 .tutorial .recorrido li { margin-bottom: 8px; }
+
+/* Logo de EducarLab: versión a color en modo claro y blanca en modo oscuro */
+.logo-institucion { display: inline-block; line-height: 0; }
+.logo-institucion img { height: auto; max-width: 100%; }
+.pie__logo { margin: 12px 0 8px !important; }
+.sobre__logo { margin: 8px 0 4px; }
