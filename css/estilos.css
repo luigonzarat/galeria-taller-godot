@@ -648,3 +648,15 @@ kbd, .ui {
   .aviso-godot { flex-direction: column; align-items: stretch; }
   .aviso-godot__edicion { display: inline-block; margin: 6px 0 0; }
 }
+
+/* Sobre el taller */
+.tutorial .datos-taller {
+  list-style: none;
+  padding: 14px 18px;
+  margin: 16px 0 8px;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  display: grid;
+  gap: 6px;
+}
+.tutorial .recorrido li { margin-bottom: 8px; }
