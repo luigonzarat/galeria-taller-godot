@@ -6,6 +6,10 @@
 *.zip
 *.exe
 *.pck
+*.rar
+
+# Proyectos de los alumnos para revisar (pesan GB; no van al repo)
+JUegos para revisar/
 
 # Basura del sistema
 Thumbs.db

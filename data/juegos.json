@@ -29,5 +29,245 @@
       "url": "",
       "tamanio": "153 MB"
     }
+  },
+  {
+    "id": "proyecto-mexico-abril",
+    "titulo": "Proyecto México",
+    "autores": [
+      "Abril"
+    ],
+    "anio": 2026,
+    "genero": "Terror",
+    "curso": "TT",
+    "descripcion": "Terror en primera persona: estás atrapado en un pueblo de noche y tenés que juntar todas las pruebas. Cuando las tenés, las rejas bajan y podés correr hasta el helicóptero que te rescata.",
+    "controles": "WASD o flechas para moverse, mouse para mirar, Shift para correr, C para agacharse, Espacio para saltar y Esc para soltar el mouse.",
+    "portada": "juegos/proyecto-mexico-abril/portada.jpg",
+    "capturas": [],
+    "godot_version": "4.5.1-stable",
+    "ejecutable": {
+      "windows": "https://drive.google.com/file/d/1rLudlj7BG_vjK-_4ObUxIy7Cnxvscrq4/view?usp=sharing",
+      "sha256": "5004DAEF43DFF0EDD2356916E70C8BDCFEB6814B317A6316B72A7DC187F4371F",
+      "tamanio": "82 MB"
+    },
+    "proyecto": {
+      "url": "https://drive.google.com/file/d/11S3hEttoXSLahoWeyUX0gWJTSaSfABa-/view?usp=sharing",
+      "tamanio": "71 MB"
+    }
+  },
+  {
+    "id": "slenderman-bastiik",
+    "titulo": "Slenderman Bastiik",
+    "autores": [
+      "Bastian"
+    ],
+    "anio": 2026,
+    "genero": "Terror",
+    "curso": "TT",
+    "descripcion": "Buscá las notas en el bosque mientras una criatura te persigue. Cuando las juntes todas aparece una puerta: encontrala y entrá para escapar.",
+    "controles": "WASD o flechas para moverse, mouse para mirar, Shift para correr, C para agacharse, Espacio para saltar y Esc para soltar el mouse.",
+    "portada": "juegos/slenderman-bastiik/portada.jpg",
+    "capturas": [],
+    "godot_version": "4.5.1-stable",
+    "ejecutable": {
+      "windows": "https://drive.google.com/file/d/1T3MY9Gs32scqZnHvUolVYHocBzZ7FmOp/view?usp=sharing",
+      "sha256": "F4AAA38BFBE735F5249197BC27F4679DF9476EF2A82D6923B25B9DC4E76686C1",
+      "tamanio": "81 MB"
+    },
+    "proyecto": {
+      "url": "https://drive.google.com/file/d/1WcCAW2OcLP8tc-EIvMnThKqMYmLHCihz/view?usp=sharing",
+      "tamanio": "69 MB"
+    }
+  },
+  {
+    "id": "slunder",
+    "titulo": "Slunder",
+    "autores": [
+      "Felipe"
+    ],
+    "anio": 2026,
+    "genero": "Terror",
+    "curso": "TT",
+    "descripcion": "Recorré el mapa buscando los objetos sin que Slunder te atrape. Con todos en la mano, andá a la cueva para escapar.",
+    "controles": "WASD o flechas para moverse, mouse para mirar, Shift para correr, C para agacharse, Espacio para saltar y Esc para soltar el mouse.",
+    "portada": "juegos/slunder/portada.jpg",
+    "capturas": [],
+    "godot_version": "4.5.1-stable",
+    "ejecutable": {
+      "windows": "https://drive.google.com/file/d/1RrmLJhabBqbLneIF_8PkwJ5Ai38Yy9lC/view?usp=sharing",
+      "sha256": "C1B181B8B858AFC548931351A35552DD8B31F790F227874203F36830DFE5E70F",
+      "tamanio": "58 MB"
+    },
+    "proyecto": {
+      "url": "https://drive.google.com/file/d/1geeV7SZKTwfbgbuqwUUp6hWfmhTXNWRR/view?usp=sharing",
+      "tamanio": "83 MB"
+    }
+  },
+  {
+    "id": "slenderman-mexico-isi",
+    "titulo": "Slenderman México",
+    "autores": [
+      "Isi"
+    ],
+    "anio": 2026,
+    "genero": "Terror",
+    "curso": "TT",
+    "descripcion": "Buscá las pruebas, conseguí la llave para abrir la entrada del laberinto y bajá a la mazmorra. Cuidado con la estamina: si corrés mucho, te cansás.",
+    "controles": "WASD o flechas para moverse, mouse para mirar, Shift para correr, C para agacharse, Espacio para saltar y Esc para soltar el mouse.",
+    "portada": "juegos/slenderman-mexico-isi/portada.jpg",
+    "capturas": [],
+    "godot_version": "4.5.1-stable",
+    "ejecutable": {
+      "windows": "https://drive.google.com/file/d/1AjbgAZgrFG1dmwjfvxLCSPJ6ZDXy832K/view?usp=sharing",
+      "sha256": "F07CB18A68CA71C34720BC4C213198CCF9D79C710BE8CF02A251F61480AD8510",
+      "tamanio": "56 MB"
+    },
+    "proyecto": {
+      "url": "https://drive.google.com/file/d/1gcsr3iUFNDxL6ZaVFj7XW041ESwmivpq/view?usp=sharing",
+      "tamanio": "65 MB"
+    }
+  },
+  {
+    "id": "slender-bautista-c",
+    "titulo": "Slender Bautista C.",
+    "autores": [
+      "Bautista C."
+    ],
+    "anio": 2026,
+    "genero": "Terror",
+    "curso": "TM",
+    "descripcion": "Explorá el bosque y sus edificios iluminados buscando las esferas. Cuando las tengas todas, encontrá la salida con luz verde antes de que te atrapen.",
+    "controles": "WASD o flechas para moverse, mouse para mirar, Shift para correr, C para agacharse, Espacio para saltar y Esc para soltar el mouse.",
+    "portada": "juegos/slender-bautista-c/portada.jpg",
+    "capturas": [],
+    "godot_version": "4.5.1-stable",
+    "ejecutable": {
+      "windows": "https://drive.google.com/file/d/12Opk2skYw8wTcR_SBTGmDCTwRLcxWbso/view?usp=sharing",
+      "sha256": "27B32A8EE63219E9DF1EB96397DA39A7A360FD0657848CDAB7DC9F0CEF4BDBF5",
+      "tamanio": "45 MB"
+    },
+    "proyecto": {
+      "url": "https://drive.google.com/file/d/1dL4rS3d5XO_tQ2sPFlwPBPUUAVeEekIe/view?usp=sharing",
+      "tamanio": "35 MB"
+    }
+  },
+  {
+    "id": "slender-gaston",
+    "titulo": "Slender Gastón",
+    "autores": [
+      "Gastón"
+    ],
+    "anio": 2026,
+    "genero": "Terror",
+    "curso": "TM",
+    "descripcion": "Encontrá los 5 carteles de \"se busca\" escondidos en el bosque y volvé al auto para escapar antes de que te agarren.",
+    "controles": "WASD o flechas para moverse, mouse para mirar, Shift para correr, C para agacharse, Espacio para saltar y Esc para soltar el mouse.",
+    "portada": "juegos/slender-gaston/portada.jpg",
+    "capturas": [],
+    "godot_version": "4.5.1-stable",
+    "ejecutable": {
+      "windows": "https://drive.google.com/file/d/1rFcnhxv05PbhW_k9pwipb26joU-CibUO/view?usp=sharing",
+      "sha256": "A18EF49527A96E454262FF9436591980D95872F7C0A4FED00DA73998F996FDF3",
+      "tamanio": "45 MB"
+    },
+    "proyecto": {
+      "url": "https://drive.google.com/file/d/17NXBOavw5ZT3Oq_RFMrOsvrDyi0YvmvW/view?usp=sharing",
+      "tamanio": "40 MB"
+    }
+  },
+  {
+    "id": "slender-thiago",
+    "titulo": "Slender Thiago",
+    "autores": [
+      "Thiago"
+    ],
+    "anio": 2026,
+    "genero": "Terror",
+    "curso": "TM",
+    "descripcion": "Buscá las notas por el pueblo y el bosque mientras un monstruo te acecha. Con todas las notas, corré hasta la salida al final de la calle.",
+    "controles": "WASD o flechas para moverse, mouse para mirar, Shift para correr, C para agacharse, Espacio para saltar y Esc para soltar el mouse.",
+    "portada": "juegos/slender-thiago/portada.jpg",
+    "capturas": [],
+    "godot_version": "4.5.1-stable",
+    "ejecutable": {
+      "windows": "https://drive.google.com/file/d/1ShZ2Y4DhNE2uwt8gNpMAYfFzjlNG2HDP/view?usp=sharing",
+      "sha256": "DBBADC7B115234CB849E5931B519FFD8F780C0797DA37EA45EA2E71B84BD625C",
+      "tamanio": "44 MB"
+    },
+    "proyecto": {
+      "url": "https://drive.google.com/file/d/1GWdy6N8OUUk3FT7auTs2KV4pLhK72qJ9/view?usp=sharing",
+      "tamanio": "32 MB"
+    }
+  },
+  {
+    "id": "slender-joaco-d",
+    "titulo": "Slender Joaco D.",
+    "autores": [
+      "Joaquín D."
+    ],
+    "anio": 2026,
+    "genero": "Terror",
+    "curso": "Grandes",
+    "descripcion": "Después de un accidente de avioneta, tenés que encontrar las X marcadas en el bosque. Cuando las juntes todas, se abre la puerta del árbol gigante: ahí adentro está la salida.",
+    "controles": "WASD o flechas para moverse, mouse para mirar, Shift para correr, C para agacharse, Espacio para saltar y Esc para soltar el mouse.",
+    "portada": "juegos/slender-joaco-d/portada.jpg",
+    "capturas": [],
+    "godot_version": "4.5.1-stable",
+    "ejecutable": {
+      "windows": "https://drive.google.com/file/d/1dC1giD7kmX020DWQ108ZGhz31LzNJ2FP/view?usp=sharing",
+      "sha256": "B52D6276A6A11DDEE9EFF2CB70CB437087EA75C1ED6897686BA970DE1E834917",
+      "tamanio": "48 MB"
+    },
+    "proyecto": {
+      "url": "https://drive.google.com/file/d/1JyDs4al-DAbJLy3Ls-0qweZA8q2_kZ7s/view?usp=sharing",
+      "tamanio": "40 MB"
+    }
+  },
+  {
+    "id": "kidmansion",
+    "titulo": "KIDMANSION",
+    "autores": [
+      "Fernando"
+    ],
+    "anio": 2026,
+    "genero": "Terror",
+    "curso": "Grandes",
+    "descripcion": "Juntá toda la comida escondida por el mapa sin que te atrapen. Cuando la tengas, se abre un portal en las ruinas: subí y entrá para escapar.",
+    "controles": "WASD o flechas para moverse, mouse para mirar, Shift para correr, C para agacharse, Espacio para saltar y Esc para soltar el mouse.",
+    "portada": "juegos/kidmansion/portada.jpg",
+    "capturas": [],
+    "godot_version": "4.5.1-stable",
+    "ejecutable": {
+      "windows": "https://drive.google.com/file/d/1HSRVIwrVsPpwi0lGyhOZfR_0PITzP-CF/view?usp=sharing",
+      "sha256": "75D203838E557C66B835E6DFF5F6024797AF491687BBE83EC9836FED96094663",
+      "tamanio": "42 MB"
+    },
+    "proyecto": {
+      "url": "https://drive.google.com/file/d/11H1cKf6mAbX4RmTpUREQoLIfAKY79VtG/view?usp=sharing",
+      "tamanio": "28 MB"
+    }
+  },
+  {
+    "id": "tripofobia",
+    "titulo": "TRIPOFOBIA",
+    "autores": [
+      "Jazmín"
+    ],
+    "anio": 2026,
+    "genero": "Terror",
+    "curso": "Grandes",
+    "descripcion": "Un mundo lleno de agujeros donde una rata te persigue. Encontrá los objetos y seguí las luces hasta el arco de la salida.",
+    "controles": "WASD o flechas para moverse, mouse para mirar, Shift para correr, C para agacharse, Espacio para saltar y Esc para soltar el mouse.",
+    "portada": "juegos/tripofobia/portada.jpg",
+    "capturas": [],
+    "godot_version": "4.5.1-stable",
+    "ejecutable": {
+      "windows": "https://drive.google.com/file/d/13HhKeXNH8GZmRW1q1vX4IFnfsKTLbKMw/view?usp=sharing",
+      "sha256": "04D9083F084FBB4141CF74E3E9B50DCBEDF967E9E38DD67B28AC3F97BE951DA3",
+      "tamanio": "51 MB"
+    },
+    "proyecto": {
+      "url": "https://drive.google.com/file/d/1zbFIHllAajQeJoQqZc8PrTxTdi0phgQU/view?usp=sharing",
+      "tamanio": "38 MB"
+    }
   }
 ]
