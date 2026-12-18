@@ -40,18 +40,18 @@
     "genero": "Terror",
     "curso": "TT",
     "descripcion": "Terror en primera persona: estás atrapado en un pueblo de noche y tenés que juntar todas las pruebas. Cuando las tenés, las rejas bajan y podés correr hasta el helicóptero que te rescata.",
-    "controles": "WASD o flechas para moverse, mouse para mirar, Shift para correr, C para agacharse, Espacio para saltar y Esc para soltar el mouse.",
+    "controles": "WASD o flechas para moverse, mouse para mirar, Shift para correr, C para agacharse, Espacio para saltar, M para ver el mapa y Esc para soltar el mouse.",
     "portada": "juegos/proyecto-mexico-abril/portada.jpg",
     "capturas": [],
     "godot_version": "4.5.1-stable",
     "ejecutable": {
-      "windows": "https://drive.google.com/file/d/1rLudlj7BG_vjK-_4ObUxIy7Cnxvscrq4/view?usp=sharing",
-      "sha256": "5004DAEF43DFF0EDD2356916E70C8BDCFEB6814B317A6316B72A7DC187F4371F",
-      "tamanio": "82 MB"
+      "windows": "https://drive.google.com/file/d/1DGyXdjByrOp_PKtwj_Ilo3L52iAIQ3lx/view?usp=sharing",
+      "sha256": "3A942BC87EC8ADAE4308EC977F0BF04C3599508BF266F5EF0C94D8FBBC30AA33",
+      "tamanio": "83 MB"
     },
     "proyecto": {
-      "url": "https://drive.google.com/file/d/11S3hEttoXSLahoWeyUX0gWJTSaSfABa-/view?usp=sharing",
-      "tamanio": "71 MB"
+      "url": "https://drive.google.com/file/d/1UCn8_D_zKGbZSrWV1rM3lLAAekXDzjuN/view?usp=sharing",
+      "tamanio": "72 MB"
     }
   },
   {
@@ -69,12 +69,12 @@
     "capturas": [],
     "godot_version": "4.5.1-stable",
     "ejecutable": {
-      "windows": "https://drive.google.com/file/d/1T3MY9Gs32scqZnHvUolVYHocBzZ7FmOp/view?usp=sharing",
-      "sha256": "F4AAA38BFBE735F5249197BC27F4679DF9476EF2A82D6923B25B9DC4E76686C1",
+      "windows": "https://drive.google.com/file/d/196IP_oYINTL1iGHAe9Q5sQHTk0fQLJiS/view?usp=sharing",
+      "sha256": "00D78DF08C1BB093072AD8CFBA16D41362FC1DC5B3CC8C9ECB2BDA887BADE99D",
       "tamanio": "81 MB"
     },
     "proyecto": {
-      "url": "https://drive.google.com/file/d/1WcCAW2OcLP8tc-EIvMnThKqMYmLHCihz/view?usp=sharing",
+      "url": "https://drive.google.com/file/d/1T2Db0M7cDxDkFmZSuII7AScRiappqZWA/view?usp=sharing",
       "tamanio": "69 MB"
     }
   },
@@ -93,12 +93,12 @@
     "capturas": [],
     "godot_version": "4.5.1-stable",
     "ejecutable": {
-      "windows": "https://drive.google.com/file/d/1RrmLJhabBqbLneIF_8PkwJ5Ai38Yy9lC/view?usp=sharing",
-      "sha256": "C1B181B8B858AFC548931351A35552DD8B31F790F227874203F36830DFE5E70F",
+      "windows": "https://drive.google.com/file/d/1-KdrXLfMx5XKp2HN4b67NeElaZRRXb68/view?usp=sharing",
+      "sha256": "138BBBC98BFB8D4BE68A6A4A3CD0B2ECB8C629B1160E26B7AA3B92C2D23D5A3C",
       "tamanio": "58 MB"
     },
     "proyecto": {
-      "url": "https://drive.google.com/file/d/1geeV7SZKTwfbgbuqwUUp6hWfmhTXNWRR/view?usp=sharing",
+      "url": "https://drive.google.com/file/d/1w-wVM9NB295srBOTGS84QexfSejSlhgB/view?usp=sharing",
       "tamanio": "83 MB"
     }
   },
@@ -117,12 +117,12 @@
     "capturas": [],
     "godot_version": "4.5.1-stable",
     "ejecutable": {
-      "windows": "https://drive.google.com/file/d/1AjbgAZgrFG1dmwjfvxLCSPJ6ZDXy832K/view?usp=sharing",
-      "sha256": "F07CB18A68CA71C34720BC4C213198CCF9D79C710BE8CF02A251F61480AD8510",
+      "windows": "https://drive.google.com/file/d/1QhCamE11aIHWT-HaXQ2PqEsXXp_En1ie/view?usp=sharing",
+      "sha256": "3DF0A23FD88A2B6D3B7B0C01FA2CF0F5D7ABA6A90DA4B111FAB7095E1F24943E",
       "tamanio": "56 MB"
     },
     "proyecto": {
-      "url": "https://drive.google.com/file/d/1gcsr3iUFNDxL6ZaVFj7XW041ESwmivpq/view?usp=sharing",
+      "url": "https://drive.google.com/file/d/1R-fMXfJXIwTFVeaEQk0o_-u5S1otQfYt/view?usp=sharing",
       "tamanio": "65 MB"
     }
   },
@@ -261,12 +261,12 @@
     "capturas": [],
     "godot_version": "4.5.1-stable",
     "ejecutable": {
-      "windows": "https://drive.google.com/file/d/13HhKeXNH8GZmRW1q1vX4IFnfsKTLbKMw/view?usp=sharing",
-      "sha256": "04D9083F084FBB4141CF74E3E9B50DCBEDF967E9E38DD67B28AC3F97BE951DA3",
+      "windows": "https://drive.google.com/file/d/1Rga4W8Bz64-Nv4GDXdYgDoOMbmXsogrV/view?usp=sharing",
+      "sha256": "2ADDB8F28AF378D58B359D575D1150A210AB6E54120CDA4C6959117F30033BC8",
       "tamanio": "51 MB"
     },
     "proyecto": {
-      "url": "https://drive.google.com/file/d/1zbFIHllAajQeJoQqZc8PrTxTdi0phgQU/view?usp=sharing",
+      "url": "https://drive.google.com/file/d/1jXvvLjpBBujzAvLOPQjXKvz6adRVmuH5/view?usp=sharing",
       "tamanio": "38 MB"
     }
   }
